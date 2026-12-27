@@ -1,0 +1,29 @@
+# Dataset: download it from CLARIN.SI (see README)
+Emoji Sentiment Ranking 1.0.zip
+Emoji_Sentiment_Ranking_1.0.zip
+emoji_dataset/
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Trained models
+*.h5
+*.keras
+*.joblib
+*.pkl
+
+# Editors and system files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Secrets
+.env
