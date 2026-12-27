@@ -9,6 +9,7 @@
   <img src="https://img.shields.io/badge/TensorFlow-ff6f00?logo=tensorflow&logoColor=white" alt="TensorFlow">
   <img src="https://img.shields.io/badge/XGBoost-1f7fdb" alt="XGBoost">
   <a href="Emoji_Sentiment.ipynb"><img src="https://img.shields.io/badge/open-the_notebook-12845a?logo=jupyter&logoColor=white" alt="Open the notebook"></a>
+  <a href="A_Comparative_Study_of_Classical_ML_Models_for_Emoji_Sentiment_Prediction.pdf"><img src="https://img.shields.io/badge/read-the_paper-8a3ffc" alt="Read the paper"></a>
 </p>
 
 This project predicts whether people use an emoji in a negative, neutral or positive way.
@@ -84,6 +85,11 @@ The score is the share of positive tweets minus the share of negative ones, so i
 | 😂 | Face with tears of joy | 14,622 | 0.22 |
 | 😭 | Loudly crying face | 5,526 | -0.09 |
 | 👿 | Imp | 70 | -0.56 |
+
+## The paper
+
+[**A Comparative Study of Classical ML Models for Emoji Sentiment Prediction**](A_Comparative_Study_of_Classical_ML_Models_for_Emoji_Sentiment_Prediction.pdf)
+(PDF, 8 pages) covers the related work, the method, and an analysis of the errors.
 
 ## Run it yourself
 
